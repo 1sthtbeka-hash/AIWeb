@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Cyber Function Menu</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px 12px;
+    background: radial-gradient(
+        circle at center,
+        #172044,
+        #050816 85%
+    );
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.menu-container {
+    width: 100%;
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 22px 15px;
+    border: 1px solid rgba(0,220,255,0.4);
+    border-radius: 20px;
+    background: rgba(15,25,55,0.85);
+    box-shadow: 0 0 25px rgba(0,200,255,0.25);
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 21px;
+    letter-spacing: 2px;
+    color: #00eaff;
+    text-shadow: 0 0 15px #00eaff;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 10px;
+    color: #899bbd;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 10px;
+    margin: 13px 0;
+    border: 1px solid rgba(0,220,255,0.3);
+    border-radius: 12px;
+
+    background: linear-gradient(
+        100deg,
+        rgba(0,180,255,0.08),
+        rgba(130,50,255,0.12)
+    );
+
+    color: white;
+    cursor: pointer;
+    transition: 0.35s;
+    text-decoration: none;
+}
+
+.menu-item:hover {
+    transform: translateX(7px) scale(1.03);
+    border-color: #00eaff;
+    box-shadow: 0 0 18px rgba(0,234,255,0.5);
+
+    background: linear-gradient(
+        100deg,
+        #063b61,
+        #342064
+    );
+}
+
+.menu-item:active {
+    transform: scale(0.96);
+}
+
+.number {
+    font-size: 11px;
+    color: #00eaff;
+    font-weight: bold;
+}
+
+.icon {
+    font-size: 22px;
+    width: 30px;
+    text-align: center;
+}
+
+.name {
+    flex: 1;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.arrow {
+    color: #00eaff;
+    font-size: 18px;
+}
+
+.footer {
+    text-align: center;
+    color: #647a9e;
+    font-size: 10px;
+    margin-top: 25px;
+    letter-spacing: 1px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="menu-container">
+
+    <h1>FUNCTION MENU</h1>
+
+    <div class="subtitle">
+        ✦ CYBER CONTROL CENTER ✦
+    </div>
+
+    <!-- 00 SCORE -->
+    <div class="menu-item"
+     onclick="window.open('https://notebook.google.com/notebook/4bb0a18d-99aa-4e63-b56e-32c921ccffe7/preview', '_blank')">
+
+        <span class="number">00</span>
+        <span class="icon">📊</span>
+        <span class="name">Score</span>
+        <span class="arrow">➜</span>
+
+</div>
+
+    <!-- 01 學習計畫與時間表 -->
+    <div class="menu-item"
+     onclick="window.open('https://notebook.google.com/notebook/e82d40e1-c066-4952-a804-3cfbbf1c31cd/preview', '_blank')">
+     <span class="number">01</span>
+     <span class="icon">▶️</span>
+     <span class="name">學習計畫與時間表</span>
+     <span class="arrow">➜</span>
+</div>
+
+    <!-- 02 GOOGLE -->
+    <div class="menu-item"
+         onclick="openPage('https://www.google.com')">
+
+        <span class="number">02</span>
+        <span class="icon">🔍</span>
+        <span class="name">Google</span>
+        <span class="arrow">➜</span>
+
+    </div>
+
+    <!-- 03 FACEBOOK -->
+    <div class="menu-item"
+         onclick="openPage('https://www.facebook.com')">
+
+        <span class="number">03</span>
+        <span class="icon">📘</span>
+        <span class="name">Facebook</span>
+        <span class="arrow">➜</span>
+
+    </div>
+
+    <!-- 04 ZALO -->
+    <div class="menu-item"
+         onclick="openPage('https://zalo.me')">
+
+        <span class="number">04</span>
+        <span class="icon">💬</span>
+        <span class="name">Zalo</span>
+        <span class="arrow">➜</span>
+
+    </div>
+
+    <!-- 05 WIKIPEDIA -->
+    <div class="menu-item"
+         onclick="openPage('https://www.wikipedia.org')">
+
+        <span class="number">05</span>
+        <span class="icon">📚</span>
+        <span class="name">Wikipedia</span>
+        <span class="arrow">➜</span>
+
+    </div>
+
+    <div class="footer">
+        SYSTEM ONLINE • VERSION 1.0
+    </div>
+
+</div>
+
+<script>
+
+function openPage(url) {
+    window.open(url, "rf");
+}
+
+</script>
+
+</body>
+</html>
